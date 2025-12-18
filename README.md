@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**cbrnex/cbrnex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+As an aspiring penetration tester, I am passionate about learning on how to defend against modern cyber threats. Currently I am building hands-on skills in ethical hacking, security analysis, and penetration testing while continuously expanding my technical knowledge.
 
-Here are some ideas to get you started:
+I see myself as one of those who make cyberspace safe for everyone by learning, sharing and applying cybersecurity practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am learning to perform vulnerability assessments, network security monitoring and penetration testing. Knowledge in JavaScript and currently learning Python.
+
+Key Skills:
+> Network and Web Application security fundamentals
+> Exposure to tools like Nmap, Burp Suite, Metasploit and Wireshark
+> Familiar with frameworks like OWASP Top 10, NIST, PCI-DSS, Cyber Kill Chain and MITRE ATT&CK
+
+Let's Connect!
+I am always eager to learn from others in cyber community, Feel free to connect with me for collaborating, opportunities and ideas.
